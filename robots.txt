@@ -1,4 +1,4 @@
-# robots.txt for Himal Smart Home (https://himalelectronics.vercel.app/)
+# robots.txt for Himal Smart Home (https://smart-home-nepal.vercel.app/)
 # Welcomes all search engine crawlers, AI search bots, and LLM indexers
 # (Googlebot, Bingbot, DuckDuckBot, Applebot, OAI-SearchBot, ChatGPT-User,
 # GPTBot, ClaudeBot, PerplexityBot, Google-Extended, Applebot-Extended, etc.).
@@ -19,4 +19,4 @@ Disallow: /trust/
 Disallow: /serve.js
 Disallow: /server.js
 
-Sitemap: https://himalelectronics.vercel.app/sitemap.xml
+Sitemap: https://smart-home-nepal.vercel.app/sitemap.xml

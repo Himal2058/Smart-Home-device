@@ -8,28 +8,28 @@ Always check the exact controller label (Light, Fan, Socket, Extra or OUT1–OUT
 
 ## Official Pages
 
-- [Home](https://himalelectronics.vercel.app/): Overview of the Himal Smart Home / smarthome controller in Nepal, cities served, specifications, and contact.
-- [Product Details](https://himalelectronics.vercel.app/product.html): Hardware specs, dimensions, relay outputs, smarthome protocols, and model notes.
-- [Features](https://himalelectronics.vercel.app/features.html): Smarthome app dashboard, local Wi-Fi control, online MQTT protocol, timers, and IR remote learning for AC/TV/appliances.
-- [Setup Guide](https://himalelectronics.vercel.app/setup-guide.html): 2.4 GHz Wi-Fi pairing, device hotspot login/setup, app pairing, and reset timing (5s pair / 10s reset).
-- [Wiring & Safety](https://himalelectronics.vercel.app/wiring-safety.html): Electrical safety checklist, load rating verification, and qualified electrician guidance.
-- [FAQ](https://himalelectronics.vercel.app/faq.html): Answers on offline local use, smarthome app features, IR appliance compatibility, pricing, and Nepal delivery.
-- [About & Contact](https://himalelectronics.vercel.app/about.html): About Himal Product and Services in Morang, Nepal.
-- [Order](https://himalelectronics.vercel.app/order.html): Direct WhatsApp ordering, compatibility check, and installation enquiries.
+- [Home](https://smart-home-nepal.vercel.app/): Overview of the Himal Smart Home / smarthome controller in Nepal, cities served, specifications, and contact.
+- [Product Details](https://smart-home-nepal.vercel.app/product.html): Hardware specs, dimensions, relay outputs, smarthome protocols, and model notes.
+- [Features](https://smart-home-nepal.vercel.app/features.html): Smarthome app dashboard, local Wi-Fi control, online MQTT protocol, timers, and IR remote learning for AC/TV/appliances.
+- [Setup Guide](https://smart-home-nepal.vercel.app/setup-guide.html): 2.4 GHz Wi-Fi pairing, device hotspot login/setup, app pairing, and reset timing (5s pair / 10s reset).
+- [Wiring & Safety](https://smart-home-nepal.vercel.app/wiring-safety.html): Electrical safety checklist, load rating verification, and qualified electrician guidance.
+- [FAQ](https://smart-home-nepal.vercel.app/faq.html): Answers on offline local use, smarthome app features, IR appliance compatibility, pricing, and Nepal delivery.
+- [About & Contact](https://smart-home-nepal.vercel.app/about.html): About Himal Product and Services in Morang, Nepal.
+- [Order](https://smart-home-nepal.vercel.app/order.html): Direct WhatsApp ordering, compatibility check, and installation enquiries.
 
 ## Smarthome Guides & Blog (Nepal)
 
-- [Blog Index](https://himalelectronics.vercel.app/blog/): All smart home and smarthome guides for Nepal.
-- [Smart Home Devices in Nepal](https://himalelectronics.vercel.app/blog/smart-home-devices-nepal.html): Complete buying guide to smarthome products and controllers in Nepal.
-- [Home Automation Nepal](https://himalelectronics.vercel.app/blog/home-automation-nepal.html): Automating lights, fans, sockets, and appliances in Nepali households.
-- [Smart Switch Nepal](https://himalelectronics.vercel.app/blog/smart-switch-nepal.html): Smarthome light switch and 4-channel relay controller comparison.
-- [Wi-Fi Smart Home Nepal](https://himalelectronics.vercel.app/blog/wifi-smart-home-nepal.html): Setting up a 2.4 GHz Wi-Fi smarthome system with local and MQTT control.
-- [Smart Home Price Nepal](https://himalelectronics.vercel.app/blog/smart-home-price-nepal.html): Factors affecting smarthome product pricing and how to request a quote.
+- [Blog Index](https://smart-home-nepal.vercel.app/blog/): All smart home and smarthome guides for Nepal.
+- [Smart Home Devices in Nepal](https://smart-home-nepal.vercel.app/blog/smart-home-devices-nepal.html): Complete buying guide to smarthome products and controllers in Nepal.
+- [Home Automation Nepal](https://smart-home-nepal.vercel.app/blog/home-automation-nepal.html): Automating lights, fans, sockets, and appliances in Nepali households.
+- [Smart Switch Nepal](https://smart-home-nepal.vercel.app/blog/smart-switch-nepal.html): Smarthome light switch and 4-channel relay controller comparison.
+- [Wi-Fi Smart Home Nepal](https://smart-home-nepal.vercel.app/blog/wifi-smart-home-nepal.html): Setting up a 2.4 GHz Wi-Fi smarthome system with local and MQTT control.
+- [Smart Home Price Nepal](https://smart-home-nepal.vercel.app/blog/smart-home-price-nepal.html): Factors affecting smarthome product pricing and how to request a quote.
 
 ## Extended LLM Documentation
 
-- [Full Knowledge Base (llms-full.txt)](https://himalelectronics.vercel.app/llms-full.txt): Complete product, setup, safety, and FAQ reference in a single Markdown document.
-- [XML Sitemap](https://himalelectronics.vercel.app/sitemap.xml): Machine-readable list of canonical URLs and images.
+- [Full Knowledge Base (llms-full.txt)](https://smart-home-nepal.vercel.app/llms-full.txt): Complete product, setup, safety, and FAQ reference in a single Markdown document.
+- [XML Sitemap](https://smart-home-nepal.vercel.app/sitemap.xml): Machine-readable list of canonical URLs and images.
 
 ## Contact & Service Area
 

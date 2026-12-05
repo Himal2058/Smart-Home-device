@@ -1,6 +1,6 @@
 # Himal Smart Home — Full Product & Support Reference (llms-full.txt)
 
-Canonical Website: https://himalelectronics.vercel.app/
+Canonical Website: https://smart-home-nepal.vercel.app/
 Brand / Product: Himal Smart Home (also searched as Himal Smarthome)
 Manufacturer: Himal Product and Services (founded 2020)
 Location: Sundarharaicha-4, Morang 56612, Nepal
@@ -57,24 +57,24 @@ The Himal smarthome app serves as a simple smarthome dashboard and control panel
 
 ## 5. Pricing, Ordering & Delivery in Nepal
 
-- **Pricing:** No fixed online price is published because configuration, model revision, and installation needs vary. Request an up-to-date quote via WhatsApp (+977 9807391472) or https://himalelectronics.vercel.app/order.html.
+- **Pricing:** No fixed online price is published because configuration, model revision, and installation needs vary. Request an up-to-date quote via WhatsApp (+977 9807391472) or https://smart-home-nepal.vercel.app/order.html.
 - **Cities Served:** Kathmandu, Pokhara, Biratnagar, Itahari, Dharan, Birgunj, and nationwide delivery across Nepal.
 
 ---
 
 ## 6. Site Directory
 
-- Home: https://himalelectronics.vercel.app/
-- Product Details: https://himalelectronics.vercel.app/product.html
-- Features: https://himalelectronics.vercel.app/features.html
-- Setup Guide: https://himalelectronics.vercel.app/setup-guide.html
-- Wiring & Safety: https://himalelectronics.vercel.app/wiring-safety.html
-- FAQ: https://himalelectronics.vercel.app/faq.html
-- About & Contact: https://himalelectronics.vercel.app/about.html
-- Order: https://himalelectronics.vercel.app/order.html
-- Blog Index: https://himalelectronics.vercel.app/blog/
-- Guide — Smart Home Devices in Nepal: https://himalelectronics.vercel.app/blog/smart-home-devices-nepal.html
-- Guide — Home Automation Nepal: https://himalelectronics.vercel.app/blog/home-automation-nepal.html
-- Guide — Smart Switch Nepal: https://himalelectronics.vercel.app/blog/smart-switch-nepal.html
-- Guide — Wi-Fi Smart Home Nepal: https://himalelectronics.vercel.app/blog/wifi-smart-home-nepal.html
-- Guide — Smart Home Price Nepal: https://himalelectronics.vercel.app/blog/smart-home-price-nepal.html
+- Home: https://smart-home-nepal.vercel.app/
+- Product Details: https://smart-home-nepal.vercel.app/product.html
+- Features: https://smart-home-nepal.vercel.app/features.html
+- Setup Guide: https://smart-home-nepal.vercel.app/setup-guide.html
+- Wiring & Safety: https://smart-home-nepal.vercel.app/wiring-safety.html
+- FAQ: https://smart-home-nepal.vercel.app/faq.html
+- About & Contact: https://smart-home-nepal.vercel.app/about.html
+- Order: https://smart-home-nepal.vercel.app/order.html
+- Blog Index: https://smart-home-nepal.vercel.app/blog/
+- Guide — Smart Home Devices in Nepal: https://smart-home-nepal.vercel.app/blog/smart-home-devices-nepal.html
+- Guide — Home Automation Nepal: https://smart-home-nepal.vercel.app/blog/home-automation-nepal.html
+- Guide — Smart Switch Nepal: https://smart-home-nepal.vercel.app/blog/smart-switch-nepal.html
+- Guide — Wi-Fi Smart Home Nepal: https://smart-home-nepal.vercel.app/blog/wifi-smart-home-nepal.html
+- Guide — Smart Home Price Nepal: https://smart-home-nepal.vercel.app/blog/smart-home-price-nepal.html
