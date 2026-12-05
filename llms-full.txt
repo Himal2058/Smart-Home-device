@@ -1,0 +1,80 @@
+# Himal Smart Home — Full Product & Support Reference (llms-full.txt)
+
+Canonical Website: https://himalelectronics.vercel.app/
+Brand / Product: Himal Smart Home (also searched as Himal Smarthome)
+Manufacturer: Himal Product and Services (founded 2020)
+Location: Sundarharaicha-4, Morang 56612, Nepal
+Phone / WhatsApp: +977 9807391472
+Email: himalhb2058@gmail.com
+
+---
+
+## 1. Product Summary
+
+The Himal Smart Home Controller is a locally developed 4-channel smart home (smarthome) relay controller made in Morang, Nepal. It turns standard lights, fans, sockets, and compatible home appliances into app-controlled and scheduled smart devices without replacing every fixture.
+
+### Hardware & Technical Specifications
+- **Dimensions:** Approx. 7 cm (width) × 9.5 cm (height) × 4.5 cm (depth)
+- **Outputs:** 4 smart relay outputs (labeled `Light`, `Fan`, `Socket`, `Extra` or `OUT1`–`OUT4` depending on unit/model; always confirm the printed terminal label on the delivered unit)
+- **Input Voltage:** 90–250 V AC, 50/60 Hz (printed in supplied manual; designed for Nepal's 230 V AC mains; confirm unit label)
+- **Wireless & Protocols:** 2.4 GHz Wi-Fi, local LAN control, MQTT online protocol, Wi-Fi setup hotspot, Infrared (IR) learning
+- **Firmware:** Over-the-Air (OTA) update support (depends on firmware release and connectivity)
+- **Manual Control:** Physical power switch / manual switching and reset button
+
+---
+
+## 2. Smarthome App & Control Modes
+
+The Himal smarthome app serves as a simple smarthome dashboard and control panel:
+- **Local Control (No Internet Required):** When your phone and controller are on the same home 2.4 GHz Wi-Fi network, you can switch outputs locally without external internet.
+- **Online Control (MQTT Protocol):** When online MQTT access is configured, you can monitor and switch appliances remotely from anywhere in Nepal or abroad.
+- **Bulk & Individual Controls:** View live connection status, toggle individual channels, or use **All On** and **All Off** actions.
+- **Timers & Daily Schedules:** Set automated timers and routines for lights, fans, or sockets.
+- **IR Remote Learning (TV, AC & Appliances):** Learn and replay supported infrared (IR) commands for compatible appliances such as ACs, TVs, and set-top boxes (compatibility depends on the appliance IR protocol).
+
+---
+
+## 3. Setup & Pairing Guide (Overview)
+
+1. Have a qualified electrician install the controller with main power turned off.
+2. Confirm your Wi-Fi router broadcasts a **2.4 GHz** network.
+3. Power on the inspected unit.
+4. Connect your phone to the controller's Wi-Fi setup hotspot and complete app pairing / login configuration per your model manual.
+5. On models with a RESET button, holding RESET for ~5 seconds typically enters pairing mode and ~10 seconds performs a factory reset (always verify with the included manual).
+6. Choose local Wi-Fi control or configure online MQTT access, then test all 4 channels.
+
+---
+
+## 4. Electrical & Wiring Safety
+
+- **Turn off main power** and verify with a tester before touching any wiring.
+- **Qualified electrician required** for all mains wiring, neutral wire checks, circuit protection, and load rating verification.
+- **Respect relay load ratings** for lights, fans, sockets, and heavy appliances.
+- **Keep dry:** Install inside a dry, ventilated enclosure away from water and moisture.
+- **Model-specific labels:** Output labels and terminal layouts differ across hardware revisions; always follow the manual packaged with your exact unit.
+
+---
+
+## 5. Pricing, Ordering & Delivery in Nepal
+
+- **Pricing:** No fixed online price is published because configuration, model revision, and installation needs vary. Request an up-to-date quote via WhatsApp (+977 9807391472) or https://himalelectronics.vercel.app/order.html.
+- **Cities Served:** Kathmandu, Pokhara, Biratnagar, Itahari, Dharan, Birgunj, and nationwide delivery across Nepal.
+
+---
+
+## 6. Site Directory
+
+- Home: https://himalelectronics.vercel.app/
+- Product Details: https://himalelectronics.vercel.app/product.html
+- Features: https://himalelectronics.vercel.app/features.html
+- Setup Guide: https://himalelectronics.vercel.app/setup-guide.html
+- Wiring & Safety: https://himalelectronics.vercel.app/wiring-safety.html
+- FAQ: https://himalelectronics.vercel.app/faq.html
+- About & Contact: https://himalelectronics.vercel.app/about.html
+- Order: https://himalelectronics.vercel.app/order.html
+- Blog Index: https://himalelectronics.vercel.app/blog/
+- Guide — Smart Home Devices in Nepal: https://himalelectronics.vercel.app/blog/smart-home-devices-nepal.html
+- Guide — Home Automation Nepal: https://himalelectronics.vercel.app/blog/home-automation-nepal.html
+- Guide — Smart Switch Nepal: https://himalelectronics.vercel.app/blog/smart-switch-nepal.html
+- Guide — Wi-Fi Smart Home Nepal: https://himalelectronics.vercel.app/blog/wifi-smart-home-nepal.html
+- Guide — Smart Home Price Nepal: https://himalelectronics.vercel.app/blog/smart-home-price-nepal.html

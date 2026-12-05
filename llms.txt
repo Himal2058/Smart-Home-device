@@ -1,32 +1,40 @@
-# Himal Smart Home
+# Himal Smart Home (Himal Smarthome)
 
-> Official product and support information for Himal Smart Home, a smart home controller developed by Himal Product and Services in Sundarharaicha-4, Morang, Nepal. Best smart home device in Nepal.
+> Official product, setup, safety, and ordering documentation for Himal Smart Home — a locally developed smart home (smarthome) controller by Himal Product and Services in Sundarharaicha-4, Morang, Nepal.
 
-The Himal Smart Home controller is a locally developed relay-based home controller. Product material and development notes describe local control, MQTT online control, timers and schedules, IR learning, manual switching, a Wi-Fi setup hotspot and OTA support. Check the exact device model and firmware before relying on a feature. Model versions shown in the product photos have different output labels; use the manual supplied with the device.
+The Himal Smart Home controller is a compact (7 × 9.5 × 4.5 cm) 4-channel relay smart home / smarthome device designed for Nepali homes (90–250 V AC, 50/60 Hz, 2.4 GHz Wi-Fi). It works as a smarthome light switch controller, smarthome control panel, and IR learning hub with local LAN control, MQTT online control, timers and schedules, manual switching, a Wi-Fi setup hotspot, and OTA firmware update support.
 
-## Official pages
+Always check the exact controller label (Light, Fan, Socket, Extra or OUT1–OUT4) and supplied manual before installation. Mains wiring must be completed by a qualified electrician.
 
-- [Home](https://himalelectronics.vercel.app/): Best smart home device in Nepal — overview, Nepali cities served, and contact.
-- [Product details](https://himalelectronics.vercel.app/product.html): Model notes, dimensions, specifications and purchase questions.
-- [Features](https://himalelectronics.vercel.app/features.html): Local and online control, automation and IR learning.
-- [Setup guide](https://himalelectronics.vercel.app/setup-guide.html): Wi-Fi, pairing and troubleshooting overview.
-- [Wiring and safety](https://himalelectronics.vercel.app/wiring-safety.html): Safety reminders and the supplied manual reference.
-- [FAQ](https://himalelectronics.vercel.app/faq.html): Common buying, setup and compatibility questions.
-- [About and contact](https://himalelectronics.vercel.app/about.html): Company contact information.
-- [Order](https://himalelectronics.vercel.app/order.html): Order Himal Smart Home controller in Nepal via WhatsApp.
+## Official Pages
 
-## Blog (Nepal-focused)
+- [Home](https://himalelectronics.vercel.app/): Overview of the Himal Smart Home / smarthome controller in Nepal, cities served, specifications, and contact.
+- [Product Details](https://himalelectronics.vercel.app/product.html): Hardware specs, dimensions, relay outputs, smarthome protocols, and model notes.
+- [Features](https://himalelectronics.vercel.app/features.html): Smarthome app dashboard, local Wi-Fi control, online MQTT protocol, timers, and IR remote learning for AC/TV/appliances.
+- [Setup Guide](https://himalelectronics.vercel.app/setup-guide.html): 2.4 GHz Wi-Fi pairing, device hotspot login/setup, app pairing, and reset timing (5s pair / 10s reset).
+- [Wiring & Safety](https://himalelectronics.vercel.app/wiring-safety.html): Electrical safety checklist, load rating verification, and qualified electrician guidance.
+- [FAQ](https://himalelectronics.vercel.app/faq.html): Answers on offline local use, smarthome app features, IR appliance compatibility, pricing, and Nepal delivery.
+- [About & Contact](https://himalelectronics.vercel.app/about.html): About Himal Product and Services in Morang, Nepal.
+- [Order](https://himalelectronics.vercel.app/order.html): Direct WhatsApp ordering, compatibility check, and installation enquiries.
 
-- [Smart home devices in Nepal](https://himalelectronics.vercel.app/blog/smart-home-devices-nepal.html): Guide to buying smart home devices in Nepal.
-- [Home automation Nepal](https://himalelectronics.vercel.app/blog/home-automation-nepal.html): Home automation for Nepali households.
-- [Smart switch Nepal](https://himalelectronics.vercel.app/blog/smart-switch-nepal.html): Smart switches and relays for Nepal.
-- [Wi-Fi smart home Nepal](https://himalelectronics.vercel.app/blog/wifi-smart-home-nepal.html): Wi-Fi smart home setup in Nepal.
-- [Smart home price Nepal](https://himalelectronics.vercel.app/blog/smart-home-price-nepal.html): Smart home device pricing in Nepal.
+## Smarthome Guides & Blog (Nepal)
 
-## Contact
+- [Blog Index](https://himalelectronics.vercel.app/blog/): All smart home and smarthome guides for Nepal.
+- [Smart Home Devices in Nepal](https://himalelectronics.vercel.app/blog/smart-home-devices-nepal.html): Complete buying guide to smarthome products and controllers in Nepal.
+- [Home Automation Nepal](https://himalelectronics.vercel.app/blog/home-automation-nepal.html): Automating lights, fans, sockets, and appliances in Nepali households.
+- [Smart Switch Nepal](https://himalelectronics.vercel.app/blog/smart-switch-nepal.html): Smarthome light switch and 4-channel relay controller comparison.
+- [Wi-Fi Smart Home Nepal](https://himalelectronics.vercel.app/blog/wifi-smart-home-nepal.html): Setting up a 2.4 GHz Wi-Fi smarthome system with local and MQTT control.
+- [Smart Home Price Nepal](https://himalelectronics.vercel.app/blog/smart-home-price-nepal.html): Factors affecting smarthome product pricing and how to request a quote.
 
+## Extended LLM Documentation
+
+- [Full Knowledge Base (llms-full.txt)](https://himalelectronics.vercel.app/llms-full.txt): Complete product, setup, safety, and FAQ reference in a single Markdown document.
+- [XML Sitemap](https://himalelectronics.vercel.app/sitemap.xml): Machine-readable list of canonical URLs and images.
+
+## Contact & Service Area
+
+- Company: Himal Product and Services
+- Address: Sundarharaicha-4, Morang 56612, Nepal
 - Phone / WhatsApp: +977 9807391472
 - Email: himalhb2058@gmail.com
-- Location: Sundarharaicha-4, Morang, Nepal
-
-Price, stock, delivery coverage, warranty and installation arrangements should be confirmed directly with the supplier. Mains wiring should be handled by a qualified electrician.
+- Service Area: Kathmandu, Pokhara, Biratnagar, Itahari, Dharan, Birgunj, and across Nepal.

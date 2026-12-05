@@ -1,17 +1,22 @@
+# robots.txt for Himal Smart Home (https://himalelectronics.vercel.app/)
+# Welcomes all search engine crawlers, AI search bots, and LLM indexers
+# (Googlebot, Bingbot, DuckDuckBot, Applebot, OAI-SearchBot, ChatGPT-User,
+# GPTBot, ClaudeBot, PerplexityBot, Google-Extended, Applebot-Extended, etc.).
+
 User-agent: *
 Allow: /
-
-Disallow: /admin
+Allow: /llms.txt
+Allow: /llms-full.txt
+Allow: /sitemap.xml
+Disallow: /admin/
 Disallow: /api/
 Disallow: /private/
-
-User-agent: OAI-SearchBot
-Allow: /
-
-User-agent: GPTBot
-Allow: /
-
-User-agent: Googlebot
-Allow: /
+Disallow: /partials/
+Disallow: /outputs/
+Disallow: /impeccable-fresh/
+Disallow: /core/
+Disallow: /trust/
+Disallow: /serve.js
+Disallow: /server.js
 
 Sitemap: https://himalelectronics.vercel.app/sitemap.xml
