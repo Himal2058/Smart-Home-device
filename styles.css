@@ -493,3 +493,4 @@ a.card:hover { border-color: var(--ink); transform: translateY(-2px); }
 .price-box .label { color: #23533c; }
 .prose .price-box { margin-top: 28px; }
 .section-head + .price-box { margin: -16px 0 24px; }
+.gbp-link { display: inline-flex; align-items: center; gap: 6px; margin-top: 6px; color: #fff; } .gbp-link svg { width: 15px; height: 15px; color: var(--w-out3); }
