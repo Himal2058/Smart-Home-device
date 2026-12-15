@@ -494,3 +494,21 @@ a.card:hover { border-color: var(--ink); transform: translateY(-2px); }
 .prose .price-box { margin-top: 28px; }
 .section-head + .price-box { margin: -16px 0 24px; }
 .gbp-link { display: inline-flex; align-items: center; gap: 6px; margin-top: 6px; color: #fff; } .gbp-link svg { width: 15px; height: 15px; color: var(--w-out3); }
+
+/* ---------- wiring section ---------- */
+.wiring { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: clamp(24px, 4vw, 48px); align-items: start; }
+.wire-map { background: var(--dark); color: #fff; border-radius: var(--r-lg); padding: clamp(20px, 3vw, 30px); position: sticky; top: 96px; }
+.wm-head, .wm-row { display: grid; grid-template-columns: 64px 110px 1fr; gap: 14px; align-items: center; }
+.wm-head { font: 500 12px/1 var(--f-mono); letter-spacing: .08em; text-transform: uppercase; color: var(--dark-muted); padding-bottom: 12px; border-bottom: 1px solid var(--dark-line); }
+.wm-head span:first-child { grid-column: 1 / 3; }
+.wm-row { padding: 14px 0; border-bottom: 1px solid var(--dark-line); font-size: 15.5px; }
+.wm-row b { font-weight: 600; }
+.wm-row span:last-child { color: #d7dade; }
+.wl { height: 6px; border-radius: 999px; background: var(--c); position: relative; }
+.wl.thick { height: 11px; }
+.wl::after { content: ""; position: absolute; right: -4px; top: 50%; width: 9px; height: 9px; margin-top: -4.5px; border-radius: 2px; background: #c9a227; }
+.wm-row:nth-of-type(2) .wl { box-shadow: inset 0 0 0 1.5px #5a6068; }
+.wm-sep { font: 500 12px/1 var(--f-mono); letter-spacing: .08em; text-transform: uppercase; color: var(--on); padding: 20px 0 6px; }
+.wm-note { color: var(--dark-muted); font-size: 14px; margin-top: 16px; }
+@media (max-width: 900px) { .wiring { grid-template-columns: 1fr; } .wire-map { position: static; } }
+@media (max-width: 420px) { .wm-head, .wm-row { grid-template-columns: 44px 92px 1fr; gap: 10px; font-size: 14.5px; } }
