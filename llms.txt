@@ -25,6 +25,16 @@ Always check the exact controller label (Light, Fan, Socket, Extra or OUT1–OUT
 - [Smart Switch Nepal](https://smart-home-nepal.vercel.app/blog/smart-switch-nepal.html): Smarthome light switch and 4-channel relay controller comparison.
 - [Wi-Fi Smart Home Nepal](https://smart-home-nepal.vercel.app/blog/wifi-smart-home-nepal.html): Setting up a 2.4 GHz Wi-Fi smarthome system with local and MQTT control.
 - [Smart Home Price Nepal](https://smart-home-nepal.vercel.app/blog/smart-home-price-nepal.html): Factors affecting smarthome product pricing and how to request a quote.
+- [Control Lights and Fan From Your Phone in Nepal](https://smart-home-nepal.vercel.app/blog/control-lights-fan-from-phone-nepal.html): What you need, wiring, and cost to switch lights, fans and sockets from a phone.
+- [Smart Homes and Power Cuts in Nepal](https://smart-home-nepal.vercel.app/blog/smart-home-load-shedding-power-cut-nepal.html): How smart switches behave during load shedding; state memory; inverter tips.
+- [Does a Smart Home Work Without Internet?](https://smart-home-nepal.vercel.app/blog/smart-home-without-internet.html): Local versus cloud control and which devices keep working offline.
+- [Smart Plug vs Smart Switch vs Relay Controller](https://smart-home-nepal.vercel.app/blog/smart-plug-vs-smart-switch-vs-controller.html): Comparison of cost, what each controls, wiring and offline use.
+- [Smart Switch Load Rating Guide](https://smart-home-nepal.vercel.app/blog/smart-switch-load-rating-guide.html): Amps to watts at 230 V, safe appliances on 6–7 A relays, when to use a contactor.
+- [Why Smart Devices Need 2.4 GHz Wi-Fi](https://smart-home-nepal.vercel.app/blog/24ghz-wifi-smart-devices.html): Router bands and fixing pairing problems on dual-band Wi-Fi.
+- [Smart Home for Elderly Parents in Nepal](https://smart-home-nepal.vercel.app/blog/smart-home-for-elderly-parents-nepal.html): Remote-controlled lights and fans, timers, helping from abroad.
+- [Control Your AC and TV With IR Learning](https://smart-home-nepal.vercel.app/blog/control-ac-tv-with-phone-ir.html): How 38 kHz IR learning works and what is compatible.
+- [Alexa and Google Home in Nepal](https://smart-home-nepal.vercel.app/blog/alexa-google-home-nepal.html): What to consider with imported voice assistants and a local alternative.
+- [Smart Switches for Shops and Offices in Nepal](https://smart-home-nepal.vercel.app/blog/smart-home-for-shops-offices-nepal.html): Timers for signboards and lights, remote checks, saving electricity.
 
 ## Extended LLM Documentation
 
