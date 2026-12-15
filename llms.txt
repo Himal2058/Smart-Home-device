@@ -33,7 +33,7 @@ Always check the exact controller label (Light, Fan, Socket, Extra or OUT1–OUT
 - [Why Smart Devices Need 2.4 GHz Wi-Fi](https://smart-home-nepal.vercel.app/blog/24ghz-wifi-smart-devices.html): Router bands and fixing pairing problems on dual-band Wi-Fi.
 - [Smart Home for Elderly Parents in Nepal](https://smart-home-nepal.vercel.app/blog/smart-home-for-elderly-parents-nepal.html): Remote-controlled lights and fans, timers, helping from abroad.
 - [Control Your AC and TV With IR Learning](https://smart-home-nepal.vercel.app/blog/control-ac-tv-with-phone-ir.html): How 38 kHz IR learning works and what is compatible.
-- [Alexa and Google Home in Nepal](https://smart-home-nepal.vercel.app/blog/alexa-google-home-nepal.html): What to consider with imported voice assistants and a local alternative.
+- [Alexa, Google Home and Voice Control in Nepal](https://smart-home-nepal.vercel.app/blog/alexa-google-home-nepal.html): Imported smart speakers in Nepal, and the voice control built into the Himal app.
 - [Smart Switches for Shops and Offices in Nepal](https://smart-home-nepal.vercel.app/blog/smart-home-for-shops-offices-nepal.html): Timers for signboards and lights, remote checks, saving electricity.
 
 ## Extended LLM Documentation
@@ -48,5 +48,5 @@ Always check the exact controller label (Light, Fan, Socket, Extra or OUT1–OUT
 - Phone / WhatsApp: +977 9807391472
 - Email: himalhb2058@gmail.com
 - Service Area: Kathmandu, Pokhara, Biratnagar, Itahari, Dharan, Birgunj, and across Nepal.
-- Price: Rs. 3,300 (New Year offer), remote control included in the box; delivery all over Nepal, courier charge extra.
+- Price: Rs. 3,300 (New Year offer), remote control included in the box, voice control built into the app; delivery all over Nepal, courier charge extra.
 - Google Business Profile: https://share.google/OIetT8eMAMe5J0UZP
