@@ -16,7 +16,8 @@ The Himal Smart Home Controller is a locally developed 4-channel smart home (sma
 ### Hardware & Technical Specifications
 - **Dimensions:** Approx. 7 cm (width) × 9.5 cm (height) × 4.5 cm (depth)
 - **Outputs:** 4 smart relay outputs (labeled `Light`, `Fan`, `Socket`, `Extra` or `OUT1`–`OUT4` depending on unit/model; always confirm the printed terminal label on the delivered unit)
-- **Input Voltage:** 90–250 V AC, 50/60 Hz (printed in supplied manual; designed for Nepal's 230 V AC mains; confirm unit label)
+- **Input Voltage:** 220–240 V AC (confirm unit label)
+- **Relay Capacity:** 6–7 A per channel (bulbs, fans, TVs, chargers, small appliances; use a contactor for heaters, irons, geysers)
 - **Wireless & Protocols:** 2.4 GHz Wi-Fi, local LAN control, MQTT online protocol, Wi-Fi setup hotspot, Infrared (IR) learning
 - **Firmware:** Over-the-Air (OTA) update support (depends on firmware release and connectivity)
 - **Manual Control:** Physical power switch / manual switching and reset button
@@ -57,7 +58,7 @@ The Himal smarthome app serves as a simple smarthome dashboard and control panel
 
 ## 5. Pricing, Ordering & Delivery in Nepal
 
-- **Pricing:** No fixed online price is published because configuration, model revision, and installation needs vary. Request an up-to-date quote via WhatsApp (+977 9807391472) or https://smart-home-nepal.vercel.app/order.html.
+- **Pricing:** Rs. 3,300 (New Year offer). Delivery all over Nepal; courier charge extra.
 - **Cities Served:** Kathmandu, Pokhara, Biratnagar, Itahari, Dharan, Birgunj, and nationwide delivery across Nepal.
 
 ---

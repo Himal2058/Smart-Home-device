@@ -2,7 +2,7 @@
 
 > Official product, setup, safety, and ordering documentation for Himal Smart Home — a locally developed smart home (smarthome) controller by Himal Product and Services in Sundarharaicha-4, Morang, Nepal.
 
-The Himal Smart Home controller is a compact (7 × 9.5 × 4.5 cm) 4-channel relay smart home / smarthome device designed for Nepali homes (90–250 V AC, 50/60 Hz, 2.4 GHz Wi-Fi). It works as a smarthome light switch controller, smarthome control panel, and IR learning hub with local LAN control, MQTT online control, timers and schedules, manual switching, a Wi-Fi setup hotspot, and OTA firmware update support.
+The Himal Smart Home controller is a compact (7 × 9.5 × 4.5 cm) 4-channel relay smart home / smarthome device designed for Nepali homes (220–240 V AC, 4 relay outputs of 6–7 A each, 2.4 GHz Wi-Fi). It works as a smarthome light switch controller, smarthome control panel, and IR learning hub with local LAN control, MQTT online control, timers and schedules, manual switching, a Wi-Fi setup hotspot, and OTA firmware update support.
 
 Always check the exact controller label (Light, Fan, Socket, Extra or OUT1–OUT4) and supplied manual before installation. Mains wiring must be completed by a qualified electrician.
 
