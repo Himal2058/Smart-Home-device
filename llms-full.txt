@@ -15,9 +15,14 @@ The Himal Smart Home Controller is a locally developed 4-channel smart home (sma
 
 ### Hardware & Technical Specifications
 - **Dimensions:** Approx. 7 cm (width) × 9.5 cm (height) × 4.5 cm (depth)
-- **Outputs:** 4 smart relay outputs (labeled `Light`, `Fan`, `Socket`, `Extra` or `OUT1`–`OUT4` depending on unit/model; always confirm the printed terminal label on the delivered unit)
-- **Input Voltage:** 220–240 V AC (confirm unit label)
-- **Relay Capacity:** 6–7 A per channel (bulbs, fans, TVs, chargers, small appliances; use a contactor for heaters, irons, geysers)
+- **Outputs:** 4 relay switches named Light (green wire), Fan (blue), Socket (yellow), Extra (red); plus 5 thin wires (black common) for 4 ordinary wall switches, never 220 V
+- **Power wires:** thick black = neutral; thick red with PHASE tag = phase, after the breaker
+- **Input Voltage:** 220 V AC
+- **Largest load:** 10 A in total for all four outputs together; 10 A fuse (use a separate contactor for heaters, irons, geysers)
+- **Warranty:** 1 year (wrong wiring not covered)
+- **In the package:** box with wires, guide book, quality check card, remote control
+- **Phone app:** Android app (version 1.3.7), or web page himal-smart-home.vercel.app on iPhone
+- **Guide book (PDF):** https://smart-home-nepal.vercel.app/guide/himal-smart-home-guide-book.pdf
 - **Wireless & Protocols:** 2.4 GHz Wi-Fi, local LAN control, MQTT online protocol, Wi-Fi setup hotspot, Infrared (IR) learning
 - **Firmware:** Over-the-Air (OTA) update support (depends on firmware release and connectivity)
 - **Manual Control:** Physical power switch / manual switching and reset button
@@ -31,7 +36,8 @@ The Himal smarthome app serves as a simple smarthome dashboard and control panel
 - **Online Control (MQTT Protocol):** When online MQTT access is configured, you can monitor and switch appliances remotely from anywhere in Nepal or abroad.
 - **Bulk & Individual Controls:** View live connection status, toggle individual channels, or use **All On** and **All Off** actions.
 - **Timers & Daily Schedules:** Set automated timers and routines for lights, fans, or sockets.
-- **IR Remote Learning (TV, AC & Appliances):** Learn and replay supported infrared (IR) commands for compatible appliances such as ACs, TVs, and set-top boxes (compatibility depends on the appliance IR protocol).
+- **TV remote:** the box learns spare buttons from infrared (38 kHz) remotes and uses them to switch outputs; Bluetooth remotes do not work. It does not send commands to ACs or TVs.
+- **Timers:** 1 minute to 24 hours; up to 8 daily schedules. **Widget**, **voice in the app**, **family codes**, **after a power cut: as it was / off / on per switch**.
 
 ---
 
@@ -40,8 +46,8 @@ The Himal smarthome app serves as a simple smarthome dashboard and control panel
 1. Have a qualified electrician install the controller with main power turned off.
 2. Confirm your Wi-Fi router broadcasts a **2.4 GHz** network.
 3. Power on the inspected unit.
-4. Connect your phone to the controller's Wi-Fi setup hotspot and complete app pairing / login configuration per your model manual.
-5. On models with a RESET button, holding RESET for ~5 seconds typically enters pairing mode and ~10 seconds performs a factory reset (always verify with the included manual).
+4. Join the phone to the Wi-Fi network starting with HimalSetup, open the Himal app, tap Set up a new box, enter the 2.4 GHz home Wi-Fi and tap Connect the box.
+5. In Settings, Sign in with Google and tap Link this box to Google. RESET: brief press = link to a new Google account within 2 minutes; hold more than 5 seconds = erase the box.
 6. Choose local Wi-Fi control or configure online MQTT access, then test all 4 channels.
 
 ---
@@ -52,7 +58,8 @@ The Himal smarthome app serves as a simple smarthome dashboard and control panel
 - **Qualified electrician required** for all mains wiring, neutral wire checks, circuit protection, and load rating verification.
 - **Respect relay load ratings** for lights, fans, sockets, and heavy appliances.
 - **Keep dry:** Install inside a dry, ventilated enclosure away from water and moisture.
-- **Model-specific labels:** Output labels and terminal layouts differ across hardware revisions; always follow the manual packaged with your exact unit.
+- **Match by colour, not by position.** If a terminal label says OUT1 to OUT4, contact Himal before connecting.
+- **Never put 220 V on a thin wire.**
 
 ---
 

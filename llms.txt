@@ -2,16 +2,16 @@
 
 > Official product, setup, safety, and ordering documentation for Himal Smart Home — a locally developed smart home (smarthome) controller by Himal Product and Services in Sundarharaicha-4, Morang, Nepal.
 
-The Himal Smart Home controller is a compact (7 × 9.5 × 4.5 cm) 4-channel relay smart home / smarthome device designed for Nepali homes (220–240 V AC, 4 relay outputs of 6–7 A each, 2.4 GHz Wi-Fi). It works as a smarthome light switch controller, smarthome control panel, and IR learning hub with local LAN control, MQTT online control, timers and schedules, manual switching, a Wi-Fi setup hotspot, and OTA firmware update support.
+The Himal Smart Home controller is a compact (7 × 9.5 × 4.5 cm) 4-channel relay smart home / smarthome device designed for Nepali homes (220 V AC, 4 relay outputs sharing 10 A in total, 10 A fuse, 2.4 GHz Wi-Fi, 1-year warranty). It works as a smarthome light switch controller, smarthome control panel, with IR learning of spare remote buttons, a home screen widget, family codes, local LAN control, MQTT online control, timers and schedules, manual switching, a Wi-Fi setup hotspot, and OTA firmware update support.
 
-Always check the exact controller label (Light, Fan, Socket, Extra or OUT1–OUT4) and supplied manual before installation. Mains wiring must be completed by a qualified electrician.
+Outputs are named Light (green wire), Fan (blue), Socket (yellow) and Extra (red); thick black is neutral and the thick red wire tagged PHASE is phase. Five thin wires connect four ordinary wall switches and must never carry 220 V. Press RESET briefly to move the box to a new Google account within 2 minutes; hold it more than 5 seconds to erase it. The app is for Android; iPhone uses a web page. Mains wiring must be completed by a qualified electrician. Official guide book (PDF): https://smart-home-nepal.vercel.app/guide/himal-smart-home-guide-book.pdf
 
 ## Official Pages
 
 - [Home](https://smart-home-nepal.vercel.app/): Overview of the Himal Smart Home / smarthome controller in Nepal, cities served, specifications, and contact.
 - [Product Details](https://smart-home-nepal.vercel.app/product.html): Hardware specs, dimensions, relay outputs, smarthome protocols, and model notes.
-- [Features](https://smart-home-nepal.vercel.app/features.html): Smarthome app dashboard, local Wi-Fi control, online MQTT protocol, timers, and IR remote learning for AC/TV/appliances.
-- [Setup Guide](https://smart-home-nepal.vercel.app/setup-guide.html): 2.4 GHz Wi-Fi pairing, device hotspot login/setup, app pairing, and reset timing (5s pair / 10s reset).
+- [Features](https://smart-home-nepal.vercel.app/features.html): Smarthome app dashboard, local Wi-Fi control, online MQTT protocol, timers, and IR learning of spare TV remote buttons, widget, family codes.
+- [Setup Guide](https://smart-home-nepal.vercel.app/setup-guide.html): 2.4 GHz Wi-Fi pairing, device hotspot login/setup, app pairing, HimalSetup Wi-Fi, linking with Google, timers, family codes, iPhone, RESET and troubleshooting.
 - [Wiring & Safety](https://smart-home-nepal.vercel.app/wiring-safety.html): Electrical safety checklist, load rating verification, and qualified electrician guidance.
 - [FAQ](https://smart-home-nepal.vercel.app/faq.html): Answers on offline local use, smarthome app features, IR appliance compatibility, pricing, and Nepal delivery.
 - [About & Contact](https://smart-home-nepal.vercel.app/about.html): About Himal Product and Services in Morang, Nepal.
@@ -29,10 +29,10 @@ Always check the exact controller label (Light, Fan, Socket, Extra or OUT1–OUT
 - [Smart Homes and Power Cuts in Nepal](https://smart-home-nepal.vercel.app/blog/smart-home-load-shedding-power-cut-nepal.html): How smart switches behave during load shedding; state memory; inverter tips.
 - [Does a Smart Home Work Without Internet?](https://smart-home-nepal.vercel.app/blog/smart-home-without-internet.html): Local versus cloud control and which devices keep working offline.
 - [Smart Plug vs Smart Switch vs Relay Controller](https://smart-home-nepal.vercel.app/blog/smart-plug-vs-smart-switch-vs-controller.html): Comparison of cost, what each controls, wiring and offline use.
-- [Smart Switch Load Rating Guide](https://smart-home-nepal.vercel.app/blog/smart-switch-load-rating-guide.html): Amps to watts at 230 V, safe appliances on 6–7 A relays, when to use a contactor.
+- [Smart Switch Load Rating Guide](https://smart-home-nepal.vercel.app/blog/smart-switch-load-rating-guide.html): Amps to watts at 230 V, safe appliances on a 10 A box, when to use a contactor.
 - [Why Smart Devices Need 2.4 GHz Wi-Fi](https://smart-home-nepal.vercel.app/blog/24ghz-wifi-smart-devices.html): Router bands and fixing pairing problems on dual-band Wi-Fi.
 - [Smart Home for Elderly Parents in Nepal](https://smart-home-nepal.vercel.app/blog/smart-home-for-elderly-parents-nepal.html): Remote-controlled lights and fans, timers, helping from abroad.
-- [Control Your AC and TV With IR Learning](https://smart-home-nepal.vercel.app/blog/control-ac-tv-with-phone-ir.html): How 38 kHz IR learning works and what is compatible.
+- [Use a TV Remote to Switch Lights and Fans](https://smart-home-nepal.vercel.app/blog/control-ac-tv-with-phone-ir.html): Teaching spare 38 kHz infrared remote buttons to the Himal box.
 - [Alexa, Google Home and Voice Control in Nepal](https://smart-home-nepal.vercel.app/blog/alexa-google-home-nepal.html): Imported smart speakers in Nepal, and the voice control built into the Himal app.
 - [Smart Switches for Shops and Offices in Nepal](https://smart-home-nepal.vercel.app/blog/smart-home-for-shops-offices-nepal.html): Timers for signboards and lights, remote checks, saving electricity.
 

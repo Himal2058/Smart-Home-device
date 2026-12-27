@@ -507,7 +507,9 @@ a.card:hover { border-color: var(--ink); transform: translateY(-2px); }
 .wl { height: 6px; border-radius: 999px; background: var(--c); position: relative; }
 .wl.thick { height: 11px; }
 .wl::after { content: ""; position: absolute; right: -4px; top: 50%; width: 9px; height: 9px; margin-top: -4.5px; border-radius: 2px; background: #c9a227; }
-.wm-row:nth-of-type(2) .wl { box-shadow: inset 0 0 0 1.5px #5a6068; }
+.wl.nb { box-shadow: inset 0 0 0 1.5px #5a6068; }
+.wl.thin { height: 3px; }
+.wl.thin::after { width: 7px; height: 7px; margin-top: -3.5px; }
 .wm-sep { font: 500 12px/1 var(--f-mono); letter-spacing: .08em; text-transform: uppercase; color: var(--on); padding: 20px 0 6px; }
 .wm-note { color: var(--dark-muted); font-size: 14px; margin-top: 16px; }
 @media (max-width: 900px) { .wiring { grid-template-columns: 1fr; } .wire-map { position: static; } }
@@ -518,3 +520,17 @@ a.card:hover { border-color: var(--ink); transform: translateY(-2px); }
 .footer-base a:hover { color: #fff; }
 .legal-date { font: 500 13px/1.5 var(--f-mono); color: var(--muted, #5b6068); }
 mark.todo { background: #fff1b8; color: #4b3a07; border: 1px dashed #c99a06; border-radius: 4px; padding: 1px 6px; }
+
+/* Guide book download */
+.guide-dl { display: flex; flex-wrap: wrap; align-items: center; gap: 18px 28px; padding: 22px 24px; border-radius: var(--r-md); background: #fff; border: 1px solid var(--line, #e2ded5); margin: 8px 0 28px; }
+.guide-dl svg.doc-ic { width: 40px; height: 40px; flex: none; color: var(--on); }
+.guide-dl div { flex: 1 1 240px; }
+.guide-dl b { display: block; font: 700 19px/1.25 var(--f-display, inherit); }
+.guide-dl span { color: var(--muted); font-size: 15px; }
+.key-table { width: 100%; border-collapse: collapse; margin: 8px 0 20px; font-size: 15.5px; }
+.key-table th, .key-table td { text-align: left; padding: 10px 12px 10px 0; border-bottom: 1px solid var(--line, #e2ded5); vertical-align: top; }
+.key-table th { font: 500 12px/1.2 var(--f-mono); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.callout.danger { background: #fde8e6; border-color: #f2b3ab; }
+.callout.danger, .callout.danger p { color: #6b1a12; }
+.guide-dl a.btn, .prose a.btn { color: #fff; text-decoration: none; }
+.key-table td:first-child { white-space: nowrap; }
