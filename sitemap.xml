@@ -91,7 +91,7 @@
   </url>
   <url>
     <loc>https://smart-home-nepal.vercel.app/faq.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -191,7 +191,7 @@
   </url>
   <url>
     <loc>https://smart-home-nepal.vercel.app/blog/alexa-google-home-nepal.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -200,5 +200,17 @@
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://smart-home-nepal.vercel.app/privacy.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://smart-home-nepal.vercel.app/terms.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
   </url>
 </urlset>
