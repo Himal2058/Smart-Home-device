@@ -534,3 +534,5 @@ mark.todo { background: #fff1b8; color: #4b3a07; border: 1px dashed #c99a06; bor
 .callout.danger, .callout.danger p { color: #6b1a12; }
 .guide-dl a.btn, .prose a.btn { color: #fff; text-decoration: none; }
 .key-table td:first-child { white-space: nowrap; }
+
+.gallery picture, .page-hero-media picture { display: contents; }

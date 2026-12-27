@@ -7,6 +7,14 @@
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
+      <image:loc>https://smart-home-nepal.vercel.app/images/himal-controller-made-in-nepal.jpg</image:loc>
+      <image:title>Himal Smart Home controller, made in Nepal label</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://smart-home-nepal.vercel.app/images/himal-controller-blue.jpg</image:loc>
+      <image:title>Himal Smart Home controller with blue front label</image:title>
+    </image:image>
+    <image:image>
       <image:loc>https://smart-home-nepal.vercel.app/images/codex-clipboard-13101811-7a70-474e-b0fc-e830bf1c94d4.jpg</image:loc>
       <image:title>Himal Smart Home controller beside a wall switchboard</image:title>
     </image:image>
@@ -33,6 +41,14 @@
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image>
+      <image:loc>https://smart-home-nepal.vercel.app/images/himal-controller-made-in-nepal.jpg</image:loc>
+      <image:title>Himal Smart Home controller, made in Nepal label</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://smart-home-nepal.vercel.app/images/himal-controller-blue.jpg</image:loc>
+      <image:title>Himal Smart Home controller with blue front label</image:title>
+    </image:image>
+    <image:image>
       <image:loc>https://smart-home-nepal.vercel.app/images/WhatsApp%20Image%202026-11-18%20at%205.54.20%20PM%20%281%29.jpeg</image:loc>
       <image:title>Himal Smart Home controller terminal block</image:title>
     </image:image>
@@ -54,6 +70,14 @@
     <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://smart-home-nepal.vercel.app/images/himal-controller-made-in-nepal.jpg</image:loc>
+      <image:title>Himal Smart Home controller, made in Nepal label</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://smart-home-nepal.vercel.app/images/himal-controller-blue.jpg</image:loc>
+      <image:title>Himal Smart Home controller with blue front label</image:title>
+    </image:image>
     <image:image>
       <image:loc>https://smart-home-nepal.vercel.app/images/WhatsApp%20Image%202026-11-18%20at%205.47.03%20PM%20%282%29.jpeg</image:loc>
       <image:title>Himal controller power switch and RESET button</image:title>
